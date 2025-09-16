@@ -1,0 +1,16 @@
+from time import sleep
+led_rouge = pyb.Pin( 'X1', pyb.Pin.OUT_PP)
+led_bleu  = pyb.Pin( 'X2', pyb.Pin.OUT_PP)
+
+def blink():
+ led_rouge.high()
+ led_bleu.low()
+ sleep(1)
+ led_rouge.low()
+ led_bleu.high()
+ sleep(1)
+ 
+ 
+ 
+while True:
+    blink()
